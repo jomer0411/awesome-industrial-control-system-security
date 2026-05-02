@@ -140,7 +140,6 @@ exploited by a malicious actuator.​
         </td> 
     </tr>
     <tr>
-    <tr>
         <td>
             <a href="https://modpackqt.com/download/" target="_blank">ModpackQT</a>
         </td>
