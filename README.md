@@ -140,6 +140,15 @@ exploited by a malicious actuator.​
         </td> 
     </tr>
     <tr>
+    <tr>
+        <td>
+            <a href="https://modpackqt.com/download/" target="_blank">ModpackQT</a>
+        </td>
+        <td>
+            ModpackQT is a modern master/slave simulator for Windows, macOS, and Linux; designed for industrial automation and advanced modbus protocol testing.
+        </td> 
+    </tr>
+    <tr>
         <td>
             <a href="https://github.com/moki-ics/modscan" target="_blank">ModScan</a>
         </td>
